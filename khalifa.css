@@ -11,6 +11,9 @@ align-items: center;
 text-align: center;
 position: sticky;
 top: 0%;
+border: 0.0001px;
+border-radius: 6px;
+padding: 7px;
 }
 .header li {
 border: solid 0.1px black;
