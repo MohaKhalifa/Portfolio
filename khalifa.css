@@ -14,12 +14,17 @@ top: 0%;
 border: 0.0001px;
 border-radius: 6px;
 padding: 7px;
+justify-content: space-around;
 }
 .header li {
 border: solid 0.1px black;
 border-radius: 3px;
 padding:3px;
 margin: 6px;
+}
+.header ul:hover {
+cursor: pointer;
+opacity: 0.75;
 }
 
 .main {
